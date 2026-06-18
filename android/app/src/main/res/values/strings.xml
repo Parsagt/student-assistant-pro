@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Student Assistant Pro</string>
+    <string name="title_activity_main">Student Assistant Pro</string>
+    <string name="package_name">com.studentassistant.pro</string>
+    <string name="custom_url_scheme">com.studentassistant.pro</string>
+</resources>
